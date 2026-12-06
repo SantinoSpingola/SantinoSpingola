@@ -7,8 +7,42 @@ desarrollo, lo despliego y lo mantengo en producción.
 
 Trabajo en **Argensys IT Services** y desarrollo proyectos propios con **Spingola**.
 
-📍 San Isidro, Buenos Aires · 🔗 [portfolio](https://portfolio.spingola.com.ar) ·
-[CV](https://portfolio.spingola.com.ar/cv/) · ✉️ santinospingola12@gmail.com
+🔗 [portfolio](https://portfolio.spingola.com.ar) · [CV](https://portfolio.spingola.com.ar/cv/) ·
+✉️ santinospingola12@gmail.com · trabajo remoto
+
+---
+
+## 🆕 Nuevo: Hornalla
+
+<table>
+<tr>
+<td width="55%" valign="top">
+<a href="https://hornalla.vercel.app"><img src="assets/hornalla.png" alt="Hornalla" /></a>
+</td>
+<td width="45%" valign="top">
+<h3><a href="https://github.com/SantinoSpingola/hornalla">Hornalla</a> · herramientas para comedores y merenderos</h3>
+Calcula cuánto cuesta dar de comer con la <b>canasta básica oficial del INDEC</b>, arma presupuesto,
+lleva la despensa y ayuda a pedir donaciones con números a la vista. Gratis, sin registro y con los
+datos en el dispositivo.<br/><br/>
+
+- Reproduce al centavo los valores de hogar que publica el INDEC
+- GitHub Actions actualiza los datos cada mes y abre un issue si algo falla
+- PWA instalable que funciona sin conexión
+
+<code>React</code> <code>Vite</code> <code>GSAP</code> <code>WebGL</code> <code>Leaflet</code> <code>Vitest</code><br/><br/>
+▶ <a href="https://hornalla.vercel.app">Usar Hornalla</a> · datos vía <a href="https://github.com/SantinoSpingola/indec-mcp">indec-mcp</a>
+</td>
+</tr>
+</table>
+
+## Open source
+
+- **[indec-mcp](https://github.com/SantinoSpingola/indec-mcp)** · servidor MCP para la API oficial del
+  INDEC: inflación, canastas, salarios, EMAE, pobreza y comercio exterior para agentes de IA. Cubre
+  los 19 datasets, publicado en [npm](https://www.npmjs.com/package/indec-mcp), con instalación guiada
+  desde Claude Code.
+- **[gestion-starter](https://github.com/SantinoSpingola/gestion-starter)** · el núcleo de Órbita
+  extraído como base reutilizable para sistemas de gestión: identidad, permisos, RLS y event bus.
 
 ---
 
@@ -80,9 +114,7 @@ Siete flujos en producción, con diagrama y decisiones de diseño:
 </tr>
 </table>
 
-**También:** [gestion-starter](https://github.com/SantinoSpingola/gestion-starter), el núcleo de
-Órbita extraído como base reutilizable para sistemas de gestión ·
-[smart-money-tracker](https://github.com/SantinoSpingola/smart-money-tracker), análisis on-chain
+**También:** [smart-money-tracker](https://github.com/SantinoSpingola/smart-money-tracker), análisis on-chain
 multicadena con detección de flotas de bots.
 
 ---
@@ -90,14 +122,14 @@ multicadena con detección de flotas de bots.
 ## Stack
 
 **IA aplicada** · Claude API · Claude Code (headless) · agentes con herramientas · DeepSeek /
-OpenAI · MCP
+OpenAI · MCP (servidores propios)
 
 **Integraciones** · n8n · Evolution API (WhatsApp) · Bitrix24 · ERPs vía REST y SOAP/WSDL ·
-ARCA · Mercado Pago · Stripe · Hotmart · Meta Graph API · OAuth2 · webhooks
+ARCA · Mercado Pago · Stripe · Hotmart · Meta Graph API · webhooks
 
 **Backend** · TypeScript · Node.js · Python · Next.js · FastAPI · PostgreSQL · Drizzle ORM · Redis
 
-**Frontend** · React · Next.js · Tailwind CSS · HTMX
+**Frontend** · React · Next.js · Vite · Tailwind CSS · HTMX · GSAP · PWA
 
 **Infraestructura** · VPS Linux · Docker Compose · Caddy · Vercel · Supabase · GitHub Actions
 
